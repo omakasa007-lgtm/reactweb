@@ -1,30 +1,19 @@
 import { useState } from 'react'
 import './App.css'
 
+import Header from './section/Header'
+import Navbar from './section/Navbar'
+import Contact from './section/Contact'
+import LeftSection from './section/LeftSection'
+import RightSection from './section/RightSection'
+
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-     <div className='mt-14 max-auto max-w-6xl grid grid-cols-[40%_60%]'>
-        <div className='sticky top-0 grid grid-rows-[35%_40%_20%]'>
-          <div>
-             <div >Chitsanuphong Sungsawat</div>
-             <div>Frontend Engineer</div>
-              <div>I build accessible, pixel-perfect digital experiences for the web</div>
-              <div>View Resume</div>
-           </div>
-        <div>Nav</div>
-       <div className='flex items-end'>Link</div>
-      </div>
-     <div>
-     <div>About</div>
-     <div className='mb-80'>Experience</div>
-     <div className='mb-80'>Experience</div>
-     <div className='mb-80'>Experience</div>
-     <div className='mb-80'>Experience</div>
-     <div className='mb-80'>Experience</div>
-     <div className='mb-80'>Experience</div>
-     </div>
+    <div className='mt-14 mx-auto max-w-6xl grid gap-y-4 lg:grid-cols-[40%_60%]'>
+      <LeftSection />
+      <RightSection />
     </div>
   )
 }
